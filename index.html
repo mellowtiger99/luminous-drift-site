@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luminous Drift — Small, bright apps from Texas</title>
+  <meta name="description" content="Luminous Drift LLC is a Texas company that makes iPhone and iPad apps, starting with Health Inspection Scores TX: Austin restaurant inspection scores on a map.">
+  <meta name="theme-color" content="#0d0221">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/monoton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/audiowide.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="mark" href="/">Luminous Drift</a>
+    <nav>
+      <a href="#apps">Apps</a>
+      <a href="#hello">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0d0221"/>
+          <stop offset="0.45" stop-color="#2a0f55"/>
+          <stop offset="0.78" stop-color="#6b1a7a"/>
+          <stop offset="1" stop-color="#c2257f"/>
+        </linearGradient>
+        <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fffb96"/>
+          <stop offset="0.5" stop-color="#ff9a3d"/>
+          <stop offset="1" stop-color="#ff2e97"/>
+        </linearGradient>
+        <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#1a0b3d"/>
+          <stop offset="1" stop-color="#0d0221"/>
+        </linearGradient>
+        <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#3b1470"/>
+          <stop offset="1" stop-color="#140630"/>
+        </linearGradient>
+        <mask id="sunSlices">
+          <rect x="0" y="0" width="1440" height="900" fill="#fff"/>
+          <rect x="0" y="540" width="1440" height="5" fill="#000"/>
+          <rect x="0" y="566" width="1440" height="7" fill="#000"/>
+          <rect x="0" y="592" width="1440" height="9" fill="#000"/>
+          <rect x="0" y="616" width="1440" height="11" fill="#000"/>
+          <rect x="0" y="639" width="1440" height="13" fill="#000"/>
+        </mask>
+        <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+          <feGaussianBlur stdDeviation="4" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <filter id="sunGlow" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="28"/>
+        </filter>
+      </defs>
+
+      <rect width="1440" height="660" fill="url(#sky)"/>
+
+      <!-- stars -->
+      <g fill="#f8f2ff">
+        <circle class="twinkle" cx="90" cy="120" r="2"/><circle class="twinkle" cx="240" cy="70" r="1.5"/>
+        <circle class="twinkle" cx="380" cy="190" r="2"/><circle class="twinkle" cx="520" cy="90" r="1.5"/>
+        <circle class="twinkle" cx="1000" cy="80" r="2"/><circle class="twinkle" cx="1130" cy="170" r="1.5"/>
+        <circle class="twinkle" cx="1290" cy="100" r="2"/><circle class="twinkle" cx="1380" cy="230" r="1.5"/>
+        <circle class="twinkle" cx="160" cy="290" r="1.5"/><circle class="twinkle" cx="1240" cy="320" r="1.5"/>
+        <circle class="twinkle" cx="660" cy="40" r="1.5"/><circle class="twinkle" cx="860" cy="150" r="1.5"/>
+      </g>
+
+      <!-- sun -->
+      <circle cx="720" cy="640" r="210" fill="#ff2e97" opacity="0.45" filter="url(#sunGlow)"/>
+      <g mask="url(#sunSlices)">
+        <circle cx="720" cy="640" r="200" fill="url(#sun)"/>
+      </g>
+
+      <!-- mountains -->
+      <g stroke="#01cdfe" stroke-width="2.5" stroke-linejoin="round" filter="url(#glow)">
+        <path d="M-20 660 L120 520 L210 590 L330 450 L450 580 L540 540 L640 660 Z" fill="url(#mtn)"/>
+        <path d="M800 660 L900 560 L980 610 L1110 470 L1230 590 L1320 530 L1460 660 Z" fill="url(#mtn)"/>
+      </g>
+      <g stroke="#01cdfe" stroke-width="1" opacity="0.45" fill="none">
+        <path d="M120 520 L180 660 M330 450 L300 660 M330 450 L400 660 M540 540 L520 660"/>
+        <path d="M900 560 L930 660 M1110 470 L1060 660 M1110 470 L1170 660 M1320 530 L1340 660"/>
+      </g>
+
+      <!-- grid floor -->
+      <rect y="660" width="1440" height="240" fill="url(#floor)"/>
+      <g stroke="#ff2e97" stroke-width="2" filter="url(#glow)" opacity="0.9">
+        <line x1="0" y1="660" x2="1440" y2="660" stroke="#ff71ce" stroke-width="3"/>
+        <line x1="0" y1="667" x2="1440" y2="667"/>
+        <line x1="0" y1="677" x2="1440" y2="677"/>
+        <line x1="0" y1="691" x2="1440" y2="691"/>
+        <line x1="0" y1="710" x2="1440" y2="710"/>
+        <line x1="0" y1="736" x2="1440" y2="736"/>
+        <line x1="0" y1="770" x2="1440" y2="770"/>
+        <line x1="0" y1="815" x2="1440" y2="815"/>
+        <line x1="0" y1="872" x2="1440" y2="872"/>
+        <line x1="720" y1="660" x2="720" y2="900"/>
+        <line x1="720" y1="660" x2="560" y2="900"/><line x1="720" y1="660" x2="880" y2="900"/>
+        <line x1="720" y1="660" x2="400" y2="900"/><line x1="720" y1="660" x2="1040" y2="900"/>
+        <line x1="720" y1="660" x2="240" y2="900"/><line x1="720" y1="660" x2="1200" y2="900"/>
+        <line x1="720" y1="660" x2="80" y2="900"/><line x1="720" y1="660" x2="1360" y2="900"/>
+        <line x1="720" y1="660" x2="-80" y2="900"/><line x1="720" y1="660" x2="1520" y2="900"/>
+        <line x1="720" y1="660" x2="-240" y2="900"/><line x1="720" y1="660" x2="1680" y2="900"/>
+        <line x1="720" y1="660" x2="-400" y2="900"/><line x1="720" y1="660" x2="1840" y2="900"/>
+        <line x1="720" y1="660" x2="-720" y2="900"/><line x1="720" y1="660" x2="2160" y2="900"/>
+      </g>
+    </svg>
+
+    <div class="hero-copy">
+      <h1 class="wordmark"><span>Luminous</span><span>Drift</span></h1>
+      <p class="tagline">Small, bright apps for iPhone and iPad. Made in Texas.</p>
+    </div>
+  </section>
+
+  <main class="home">
+    <section class="section" id="about">
+      <h2>What we do</h2>
+      <p class="lede">Luminous Drift LLC is a small Texas studio that designs and builds friendly, useful apps for Apple devices. We care about clean design, plain language and leaving your personal data where it belongs: with you.</p>
+
+      <div class="window" id="apps">
+        <div class="window-bar">
+          <span>APPS.EXE</span>
+          <span class="btns" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+        <div class="window-body app">
+          <svg class="icon" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <clipPath id="iconClip"><rect width="120" height="120" rx="26"/></clipPath>
+              <linearGradient id="iconSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2a0f55"/><stop offset="1" stop-color="#ff2e97"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="url(#iconClip)">
+              <rect width="120" height="120" fill="url(#iconSky)"/>
+              <rect y="78" width="120" height="42" fill="#0d0221"/>
+              <g stroke="#01cdfe" stroke-width="1.5">
+                <line x1="0" y1="78" x2="120" y2="78"/><line x1="0" y1="86" x2="120" y2="86"/>
+                <line x1="0" y1="98" x2="120" y2="98"/><line x1="0" y1="114" x2="120" y2="114"/>
+                <line x1="60" y1="78" x2="60" y2="120"/><line x1="60" y1="78" x2="30" y2="120"/>
+                <line x1="60" y1="78" x2="90" y2="120"/><line x1="60" y1="78" x2="0" y2="120"/>
+                <line x1="60" y1="78" x2="120" y2="120"/>
+              </g>
+              <path d="M60 18c-14 0-24.5 10.5-24.5 24C35.5 60 60 86 60 86s24.5-26 24.5-44C84.5 28.5 74 18 60 18z" fill="#fffb96" stroke="#0d0221" stroke-width="3"/>
+              <circle cx="60" cy="42" r="10" fill="#ff2e97"/>
+            </g>
+          </svg>
+          <div>
+            <span class="pill">Coming soon to the App Store</span>
+            <h3>Health Inspection Scores TX</h3>
+            <p>Restaurant health inspection scores on a map, for iPhone and iPad. Starting with Austin, using public data from the City of Austin, with more Texas cities to come.</p>
+            <p><a href="/health-inspection-scores-tx/privacy/">Privacy policy</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stripes" aria-hidden="true"></div>
+
+    <section class="section hello" id="hello">
+      <h2>Say hello</h2>
+      <p>Questions, ideas, or a restaurant score that looks off? Drop us a line.</p>
+      <a class="email" href="mailto:hello@luminous-drift.com">hello@luminous-drift.com</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Luminous Drift LLC &middot; A Texas limited liability company</p>
+    <p><a href="/health-inspection-scores-tx/privacy/">Health Inspection Scores TX privacy policy</a> &middot; <a href="mailto:hello@luminous-drift.com">hello@luminous-drift.com</a></p>
+    <p>This site uses no cookies, analytics or tracking.</p>
+  </footer>
+
+</body>
+</html>
