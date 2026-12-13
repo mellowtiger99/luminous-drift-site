@@ -7,6 +7,6 @@ Static website for Luminous Drift LLC. Plain HTML and CSS: no build step, no Jav
 - `404.html`: page-not-found
 - `styles.css`, `favicon.svg`, `fonts/`
 
-Fonts: Monoton, Audiowide and Outfit, all under the SIL Open Font License.
+Fonts: Inter Tight, under the SIL Open Font License.
 
 To preview on a Mac: open `index.html` in a browser for a rough look, or run `python3 -m http.server 8000` in this folder and visit http://localhost:8000 for the real thing.
