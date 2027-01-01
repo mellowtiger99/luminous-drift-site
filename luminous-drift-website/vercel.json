@@ -1,6 +1,0 @@
-{
-  "redirects": [
-    { "source": "/health-inspection-scores-tx/privacy", "destination": "/privacy/", "permanent": true },
-    { "source": "/health-inspection-scores-tx/privacy/", "destination": "/privacy/", "permanent": true }
-  ]
-}
